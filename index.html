@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Advanced Library Management System</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="logo">📚 Smart Library</div>
+    <nav class="top-nav">
+      <a href="#">Dashboard</a>
+      <a href="#">Books</a>
+      <a href="#">Members</a>
+      <a href="#">Transactions</a>
+      <a href="#" class="logout">Logout</a>
+    </nav>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h2>Library Panel</h2>
+      <ul>
+        <li><a href="#">🏠 Overview</a></li>
+        <li><a href="#">📖 Manage Books</a></li>
+        <li><a href="#">👤 Manage Members</a></li>
+        <li><a href="#">📤 Issue Book</a></li>
+        <li><a href="#">📥 Return Book</a></li>
+        <li><a href="#">📊 Reports</a></li>
+      </ul>
+    </aside>
+
+    <main class="content">
+      <section class="stats">
+        <div class="stat-card">
+          <h3>Total Books</h3>
+          <p>350</p>
+        </div>
+        <div class="stat-card">
+          <h3>Available</h3>
+          <p>275</p>
+        </div>
+        <div class="stat-card">
+          <h3>Issued</h3>
+          <p>75</p>
+        </div>
+        <div class="stat-card">
+          <h3>Members</h3>
+          <p>120</p>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2>Recently Added Books</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Book Name</th>
+              <th>Author</th>
+              <th>Category</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>201</td>
+              <td>Java Complete Guide</td>
+              <td>Herbert Schildt</td>
+              <td>Programming</td>
+              <td class="available">Available</td>
+            </tr>
+            <tr>
+              <td>202</td>
+              <td>Clean Code</td>
+              <td>Robert C. Martin</td>
+              <td>Software</td>
+              <td class="issued">Issued</td>
+            </tr>
+            <tr>
+              <td>203</td>
+              <td>Python Crash Course</td>
+              <td>Eric Matthes</td>
+              <td>Programming</td>
+              <td class="available">Available</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    <p>© 2026 Smart Library Management System</p>
+  </footer>
+
+</body>
+</html>
